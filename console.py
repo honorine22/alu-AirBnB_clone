@@ -17,6 +17,8 @@ from models.place import Place
 from models.review import Review
 
 
+import utils.transport
+import utils.session
 # Global variable of registered models
 classes = storage.models
 
